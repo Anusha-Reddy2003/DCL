@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E Anusha Reddy | Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;;
+      background: #fdfdfd;
+      color: #333;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(135deg, #115bcb, #2575fc);
+      color: white;
+      text-align: center;
+      padding: 4rem 1rem;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+      animation: fadeInDown 1.2s ease-in-out;
+    }
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+      animation: fadeInUp 1.2s ease-in-out;
+    }
+
+    nav {
+      background: #333;
+      text-align: center;
+      padding: 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav a {
+      color: white;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: #ffcc00; }
+
+    section {
+      padding: 3rem 10%;
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.6s ease-in-out;
+    }
+    section.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    h2 {
+      color: #6a11cb;
+      margin-bottom: 1rem;
+      border-left: 5px solid #2575fc;
+      padding-left: 0.5rem;
+    }
+
+    .card {
+      background: #fff;
+      padding: 1rem 1.5rem;
+      margin: 1rem 0;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    footer {
+      text-align: center;
+      background: #333;
+      color: white;
+      padding: 1.5rem;
+      margin-top: 2rem;
+    }
+    footer a {
+      color: #ffcc00;
+      margin: 0 0.5rem;
+      text-decoration: none;
+    }
+
+    /* Animations */
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>E Anusha Reddy</h1>
+    <p>Full-Stack Intern | Dhee Coding Lab</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#internships">Internships</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a motivated and detail-oriented fresher with a strong foundation in HTML, CSS, and Java, along with growing expertise in full-stack development. 
+      Passionate about building efficient, user-friendly, and scalable web applications, I am eager to apply my knowledge in both frontend and backend technologies.
+       I enjoy solving problems through clean, structured code and continuously improving my technical skills.
+        My goal is to contribute to dynamic development teams where I can learn, collaborate, and add value by delivering innovative solutions. 
+        With strong communication, adaptability, and teamwork skills, I am committed to excelling as a Full-Stack Developer and contributing meaningfully to organizational success.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="card">
+      <p><b>Languages:</b> Java, SQL, Python</p>
+      <p><b>Web Technologies:</b> HTML, CSS</p>
+      <p><b>Frameworks:</b> Django</p>
+      <p><b>Soft Skills:</b> Problem Solving, Communication, Team Collaboration</p>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="card">
+      <p><b>BTech in AI & DS</b> – Mother Theresa Institute of Engineering and Technology, 2025 – 78%</p>
+    </div>
+    <div class="card">
+      <p><b>Intermediate (MPC)</b> – Sri Vivekananda Junior College, 2021 – 89%</p>
+    </div>
+    <div class="card">
+      <p><b>SSC</b> – Sri Vani Vidyalaya, 2019 – 93%</p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="card">
+      <h3>Online Job Portal</h3>
+      <p><b>Technologies:</b> HTML, CSS, JavaScript, Django</p>
+      <p><b>Role:</b> Backend development & frontend integration</p>
+      <p><b>Achievements:</b> Improved system reliability & responsiveness</p>
+    </div>
+    <div class="card">
+      <h3>Face Recognition Attendance System</h3>
+      <p><b>Technologies:</b> Python, OpenCV, Raspberry Pi GPIO, RFID</p>
+      <p><b>Role:</b> Team Leader overseeing software-hardware integration</p>
+      <p><b>Achievements:</b> Delivered robust real-time attendance logging</p>
+    </div>
+  </section>
+
+  <section id="internships">
+    <h2>Internships</h2>
+    <div class="card">
+      <p><b>Full Stack Intern</b> – Dhee Coding Lab (Java Technologies)</p>
+    </div>
+    <div class="card">
+      <p><b>Virtual Internship on AI-ML-DS</b> – IIDT with Blackbucks at APSCHE (8 weeks)</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+      <p>📧 Email: <a href="mailto:reddyeanusha@gmail.com">reddyeanusha@gmail.com</a></p>
+      <p>📞 Phone: 6304009699</p>
+      <p>🔗 <a href="https://linkedin.com/in/anushareddy07" target="_blank">LinkedIn</a> | 
+         <a href="https://github.com/anushareddye" target="_blank">GitHub</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 E Anusha Reddy | Portfolio</p>
+  </footer>
+
+  <script>
+    // Fade-in animation when sections come into view
+    const sections = document.querySelectorAll("section");
+    const options = { threshold: 0.2 };
+
+    const observer = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("show");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, options);
+
+    sections.forEach(section => {
+      observer.observe(section);
+    });
+  </script>
+
+</body>
+</html>
